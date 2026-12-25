@@ -65,6 +65,7 @@ nav a.l{font-size:14px;text-decoration:none;opacity:.85}
 <nav><div class="wrap">
   <b>GOA GONG</b>
   <a class="l" href="#land" data-ru="Участок">The land</a>
+  <a class="l" href="#ready" data-ru="Готово">Ready</a>
   <a class="l" href="#views" data-ru="Виды">Views</a>
   <a class="l" href="#gallery" data-ru="Обзор">Tour</a>
   <a class="l" href="#plan" data-ru="План">Plan</a>
@@ -132,7 +133,7 @@ nav a.l{font-size:14px;text-decoration:none;opacity:.85}
       <li><b data-ru="Где">Location</b><span data-ru="Jalan Melang Kaja, Кутух, Южная Кута, Бадунг">Jalan Melang Kaja, Kutuh, South Kuta, Badung</span></li>
       <li><b data-ru="Площадь">Area</b><span data-ru="около 96 are всего, 69 are к оплате">about 96 are in total, 69 are to pay for</span></li>
       <li><b data-ru="Формат">Format</b><span data-ru="долгосрочная аренда на 47 лет">long-term lease for 47 years</span></li>
-      <li><b data-ru="Зона">Zoning</b><span data-ru="Yellow Zone (жёлтая) по данным владельца, требует проверки">Yellow Zone according to the owner, to be verified</span></li>
+      <li><b data-ru="Зона">Zoning</b><span data-ru="Yellow Zone (жёлтая) — подтверждено документами, все документы на руках у собственника">Yellow Zone, confirmed by documents; the owner holds all the papers</span></li>
       <li><b data-ru="Вилла на территории">Villa on site</b><span data-ru="не входит в базовую цену, можно обсудить сделку вместе с виллой">not in the base price, a deal together with the villa can be discussed</span></li>
       <li><b data-ru="Вложено в инфраструктуру">Invested in infrastructure</b><span data-ru="около $300 000 по данным владельца">about $300,000, according to the owner</span></li>
     </ul>
@@ -140,6 +141,33 @@ nav a.l{font-size:14px;text-decoration:none;opacity:.85}
   <div class="two" style="margin-top:28px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
     <img class="ph" src="img/top_en.jpg" data-src-ru="img/top_ru.jpg" alt="Plot seen from above" style="aspect-ratio:4/3">
     <img class="ph" src="img/side_en.jpg" data-src-ru="img/side_ru.jpg" alt="Plot and surroundings" style="aspect-ratio:4/3">
+  </div>
+</div></section>
+
+<style>
+.ready{background:#f6f1e6}
+.okg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.okg .card{position:relative;padding-top:62px}
+.okg .card::before{content:"✓";position:absolute;left:22px;top:20px;width:30px;height:30px;border-radius:50%;background:var(--g);color:var(--s);display:grid;place-items:center;font-weight:700;font-size:16px}
+.okg .card h3{margin:0 0 6px}.okg .card p{margin:0;color:var(--mut)}
+.okg .card.hl{grid-column:span 2;background:var(--g);color:#fff;border-color:var(--g)}
+.okg .card.w2{grid-column:span 2;background:#fffaf0;border:1.5px solid var(--s)}
+.okg .card.hl p{color:#e3ddcf}.okg .card.hl::before{background:var(--s);color:var(--g)}
+@media(max-width:860px){.okg{grid-template-columns:minmax(0,1fr)}.okg .card.hl,.okg .card.w2{grid-column:auto}}
+.deal{display:inline-flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;border:1.5px solid var(--s);border-radius:14px;padding:14px 18px;margin:0 0 28px}
+.deal b{color:var(--s);font-size:18px;letter-spacing:.04em;text-transform:uppercase}.deal span{color:#e3ddcf}
+</style>
+<section class="ready" id="ready"><div class="wrap">
+  <h2 data-ru="Упакованный проект: всё уже сделано">A packaged project: the groundwork is done</h2>
+  <p class="sub" data-ru="Вам не нужно начинать с нуля. Юридическая работа, изыскания, дорога и озеленение уже выполнены — можно сразу переходить к проекту.">You do not start from zero. The legal work, surveys, road and landscaping are already done, so you can move straight to your project.</p>
+  <div class="okg">
+    <div class="card hl"><h3 data-ru="Двойная юридическая проверка">Two full due diligence checks</h3><p data-ru="Участок прошёл 2 due diligence. Долгая юридическая история закрыта: документы и согласия всех наследников и сторон собраны, переданы и переоформлены. Покупатель может провести и свою проверку — это займёт меньше времени, потому что всё уже собрано.">The land has passed 2 due diligence checks. A long legal history is closed: documents and consents from all heirs and parties have been collected, handed over and re-registered. A buyer can still run their own check, and it goes faster because everything is already in place.</p></div>
+    <div class="card"><h3 data-ru="Полный комплект документов">Full set of documents</h3><p data-ru="Все документы собраны и готовы к передаче покупателю.">All documents are collected and ready to hand over.</p></div>
+    <div class="card"><h3 data-ru="Топография и геодезия">Topography and geodesy</h3><p data-ru="Топографическая и геодезическая съёмка выполнены.">Topographic and geodetic surveys are completed.</p></div>
+    <div class="card"><h3 data-ru="Дорога между будущими виллами">Road between future villas</h3><p data-ru="Внутренняя дорога 5,5 м уже проходит между будущими участками.">A 5.5 m internal road already runs between the future lots.</p></div>
+    <div class="card"><h3 data-ru="Озеленение высажено">Landscaping planted</h3><p data-ru="Деревья и зелень уже посажены — территория выглядит готовой.">Trees and greenery are already planted, so the site looks finished.</p></div>
+    <div class="card w2"><h3 data-ru="Виды и природа">Views and nature</h3><p data-ru="Открытые виды с участка и деревья на территории.">Open views from the plot and trees across the site.</p></div>
+    <div class="card"><h3 data-ru="Инфраструктура построена">Infrastructure built</h3><p data-ru="Скважина, резервуар, забор, ворота и ливнёвка уже сделаны — около $300&nbsp;000 вложено.">Borehole, reservoir, fence, gates and drainage are done, about $300,000 invested.</p></div>
   </div>
 </div></section>
 
@@ -240,6 +268,7 @@ nav a.l{font-size:14px;text-decoration:none;opacity:.85}
 <section class="price" id="price"><div class="wrap">
   <h2 data-ru="Стоимость и условия">Price and terms</h2>
   <p class="sub" style="color:#d6d0c2" data-ru="Весь предлагаемый участок на 47 лет.">The whole offered plot for 47 years.</p>
+  <div class="deal"><b data-ru="Вход ниже рынка">Below-market entry</b><span data-ru="После снижения цены — одно из самых выгодных предложений в районе.">After the price reduction, one of the best-value offers in the area.</span></div>
   <div class="pbox">
     <div>
       <div class="big">22.701B IDR</div>
